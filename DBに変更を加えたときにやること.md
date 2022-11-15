@@ -2,6 +2,7 @@
 
 prisma.schemaに変更を加えたら、以下を実行してください。
 ```
+npx prisma format  # フォーマット＋依存関係を解消してくれる
 npx prisma migrate dev
 npx prisma generate
 ```
